@@ -22,7 +22,16 @@
 
 # misc
 .DS_Store
+**/.DS_Store
 *.pem
+
+# Source PDFs for the books section (~82 MB of scans).
+# Only the generated page images in public/books/ are committed — regenerate
+# them with ./scripts/build-books.sh. Keep the PDFs in your own storage.
+/Books/
+
+# The old single-page tribute site, kept locally for reference only.
+/_legacy/
 
 # debug
 npm-debug.log*
@@ -32,6 +41,8 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+# ...but the template carries no secrets and everyone needs it
+!.env.example
 
 # vercel
 .vercel
@@ -39,3 +50,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+CLAUDE.md
+AGENTS.md
